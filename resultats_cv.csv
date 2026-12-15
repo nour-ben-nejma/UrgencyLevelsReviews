@@ -1,0 +1,7 @@
+﻿vectorisation,modele,f1_cv_moyen,ecart_type
+caracteres 2-5,SVM linéaire,0.755,0.037
+mots 1-2,Régression logistique,0.744,0.025
+caracteres 2-5,Régression logistique,0.743,0.03
+mots 1-2,SVM linéaire,0.729,0.031
+mots 1-2,Naive Bayes,0.67,0.052
+caracteres 2-5,Naive Bayes,0.631,0.039

@@ -1,0 +1,8 @@
+{
+  "modele": "caracteres 2-5 + SVM linéaire",
+  "f1_cv_moyen": 0.755,
+  "f1_macro_test": 0.783,
+  "taille_train": 712,
+  "taille_test": 140,
+  "version_donnees": "echantillon_annotation_v2"
+}

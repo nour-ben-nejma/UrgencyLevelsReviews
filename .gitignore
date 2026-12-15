@@ -1,5 +1,2 @@
-*.csv
-*.json
-avis_enregistres.csv
 __pycache__/
 .ipynb_checkpoints/
